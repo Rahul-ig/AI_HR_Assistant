@@ -1,0 +1,41 @@
+HR Knowledge Base for AI
+
+1. Core HR Functions:
+   - Recruitment: Job analysis, sourcing, interviewing, selection, onboarding.
+   - Payroll: Salary structure, deductions, tax compliance, payment cycles.
+   - Benefits: Health insurance, retirement plans, leave policies.
+   - Employee Records: Maintaining accurate and confidential employee data.
+
+2. Compliance & Labor Laws:
+   - Equal Employment Opportunity (EEO) regulations.
+   - Workplace safety standards (OSHA).
+   - Anti-discrimination and harassment policies.
+   - Data privacy laws (GDPR, HIPAA).
+
+3. Performance Management:
+   - Goal setting and KPIs.
+   - Regular performance reviews.
+   - Feedback mechanisms.
+   - Performance Improvement Plans (PIPs).
+
+4. Employee Engagement:
+   - Recognition programs.
+   - Surveys and feedback loops.
+   - Career development opportunities.
+   - Work-life balance initiatives.
+
+5. HR Metrics & Analytics:
+   - Turnover rate.
+   - Time-to-hire.
+   - Employee satisfaction scores.
+   - Training ROI.
+
+6. HR Technology:
+   - Human Resource Information Systems (HRIS).
+   - Applicant Tracking Systems (ATS).
+   - AI in HR: Resume screening, predictive analytics, chatbots.
+
+7. Future Trends:
+   - Remote work policies.
+   - Diversity, Equity, and Inclusion (DEI).
+   - Continuous learning and upskilling.
