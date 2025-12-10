@@ -23,7 +23,7 @@ An intelligent HR assistant powered by IBM Watsonx.ai using Meta Llama 3.2 90B V
 
 ## REST API Endpoints
 
-**Base URL**: `https://your-space-name.hf.space`
+**Base URL**: `https://ai-hr-assistant.hf.space`
 
 - `GET /health` - Health check
 - `POST /api/chat` - Chat with HR assistant
@@ -47,21 +47,21 @@ Simply use the Gradio interface at the root URL.
 
 **Chat:**
 ```bash
-curl -X POST https://your-space-name.hf.space/api/chat \
+curl -X POST https://ai-hr-assistant.hf.space/api/chat \
   -H "Content-Type: application/json" \
   -d '{"message": "What is the leave policy?"}'
 ```
 
 **Policy Summary:**
 ```bash
-curl -X POST https://your-space-name.hf.space/api/policy-summary \
+curl -X POST https://ai-hr-assistant.hf.space/api/policy-summary \
   -H "Content-Type: application/json" \
   -d '{"policy_name": "Leave Policy"}'
 ```
 
 **Sentiment Analysis:**
 ```bash
-curl -X POST https://your-space-name.hf.space/api/sentiment-analysis \
+curl -X POST https://ai-hr-assistant.hf.space/api/sentiment-analysis \
   -H "Content-Type: application/json" \
   -d '{"text": "I really enjoy working here!"}'
 ```
